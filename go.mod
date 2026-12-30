@@ -95,3 +95,5 @@ require (
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20250324211829-b45e905df463 // indirect
 	nhooyr.io/websocket v1.8.6 // indirect
 )
+
+replace golang.org/x/crypto v0.39.0 => patch.socket.dev/gopatch/c1628df7-7385-40fe-ad6b-bdd6d6ff1bc9 v0.39.0-socketpatch.1
